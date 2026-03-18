@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Actualités - FRPW Catch</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="/src/style.css">
+</head>
+<body>
+
+<header class="main-header">
+    <nav class="navbar">
+        <a href="index.html" class="navbar-logo">
+            <img src="/images/logo.png" alt="Logo FRPW Catch">
+        </a>
+        <div class="navbar-desktop-items">
+            <ul class="navbar-links">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="roster.html">Roster</a></li>
+                <li><a href="events.html">Événements</a></li>
+                <li><a href="actu.html">Actualités</a></li>
+                <li><a href="videos.html">Vidéo</a></li>
+                <li><a href="benevolat.html">Bénévolat</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="navbar-buttons">
+                <a href="#" class="btn btn-secondary">Faire un don</a>
+                <a href="#" class="btn btn-primary">Billetterie</a>
+            </div>
+        </div>
+        <button class="mobile-nav-toggle" aria-label="Ouvrir le menu">
+            <span class="hamburger-line"></span>
+            <span class="hamburger-line"></span>
+            <span class="hamburger-line"></span>
+        </button>
+    </nav>
+</header>
+
+<div class="mobile-nav"></div>
+
+<main>
+    <section class="page-header">
+        <div class="container">
+            <h1>Actualités</h1>
+        </div>
+    </section>
+
+    <section class="container fade-in-section">
+        <div class="news-layout">
+            <div class="news-main-column">
+                <article class="news-post-card">
+                    <a href="#" class="news-post-image-link"><img src="/images/news/resultats-show.jpg" alt="Image d'un combat"></a>
+                    <div class="news-post-content">
+                        <p class="post-meta">20 Octobre 2025 | Résultats</p>
+                        <h2><a href="#">Retour sur le show explosif de Lyon !</a></h2>
+                        <p>Découvrez les résultats complets d'une soirée inoubliable...</p>
+                        <a href="#" class="read-more-link">Lire la suite &rarr;</a>
+                    </div>
+                </article>
+            </div>
+            <aside class="news-sidebar">
+                <div class="sidebar-widget">
+                    <h3>Prochain Show</h3>
+                    <img src="/images/evenements/affiche-guerre-des-titans.jpg" alt="Affiche Guerre des Titans IV">
+                    <a href="events.html" class="btn btn-primary">Voir les détails</a>
+                </div>
+            </aside>
+        </div>
+    </section>
+</main>
+
+<footer class="main-footer">
+    <div class="container">
+        <div class="footer-content">
+            <img src="/images/logo_blanc.png" alt="Logo FRPW Catch en blanc" class="footer-logo">
+            <p>&copy; 2025 FRPW Catch. Tous droits réservés.</p>
+        </div>
+    </div>
+</footer>
+
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>
